@@ -1,0 +1,16 @@
+
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1f2937;--muted:#6b7280;--brand:#111827;--blue:#4f46e5;--green:#059669;--red:#dc2626;--amber:#d97706}
+*{box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:var(--brand);color:white;padding:28px 32px}header h1{margin:0 0 8px}header p{max-width:950px}
+nav{position:sticky;top:0;z-index:10;background:white;border-bottom:1px solid #ddd;padding:10px 16px}
+nav a{display:inline-block;margin:4px;padding:7px 10px;border-radius:8px;background:#eef2ff;color:#111827;text-decoration:none;font-size:14px}
+main{max-width:1150px;margin:auto;padding:22px}.card{background:white;border:1px solid #ddd;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+h2{border-bottom:3px solid var(--brand);padding-bottom:8px;margin-top:34px}.tag{display:inline-block;background:#e0f2fe;border-radius:999px;padding:3px 8px;margin:2px;font-size:12px}.warn{border-left:6px solid var(--red)}.good{border-left:6px solid var(--green)}.theory{border-left:6px solid var(--blue)}.exam{border-left:6px solid var(--amber)}
+table{border-collapse:collapse;width:100%;background:white;margin:12px 0}td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}th{background:#f3f4f6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.small{color:var(--muted);font-size:14px}
+button{padding:8px 12px;border:0;border-radius:8px;background:#111827;color:white;margin:5px;cursor:pointer}
+input,select{padding:9px;border:1px solid #bbb;border-radius:8px;margin:4px;max-width:100%}
+.solution{background:#f0fdf4;border-left:6px solid var(--green)}.mistake{background:#fff1f2;border-left:6px solid var(--red);padding:10px;border-radius:8px}
+details{background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;margin:10px 0}summary{font-weight:bold;cursor:pointer}
+svg{max-width:100%;height:auto;background:white;border:1px solid #ddd;border-radius:12px;padding:10px}
+@media print{nav,button,input,select{display:none}.card{break-inside:avoid;box-shadow:none}body{background:white}}

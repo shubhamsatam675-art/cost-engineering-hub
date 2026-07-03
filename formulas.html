@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Formula Book</title><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><script src="app.js"></script></head><body><header><h1>Formula Book</h1><p>Cost Engineering exam preparation hub: open-book strategy, professor-style word problems, theory answers, numericals, MTM, MHR, MOH, software, break-even and mock papers.</p></header>
+<nav>
+<a href="index.html">Home</a><a href="formulas.html">Formulas</a><a href="theory.html">Theory</a><a href="tricks.html">Professor Tricks</a>
+<a href="moh.html">MOH</a><a href="mhr.html">MHR</a><a href="bottomup.html">Bottom-up</a><a href="mtm.html">MTM</a>
+<a href="injection.html">Injection</a><a href="software.html">Software</a><a href="breakeven.html">Break-even</a><a href="mockpapers.html">Mock Papers</a><a href="calculators.html">Calculators</a>
+</nav>
+<main>
+<input oninput="searchPage(this.value)" placeholder="Search formulas..." />
+<section class="searchable card">
+<h2>Formula sheet</h2>
+<table>
+<tr><th>Topic</th><th>Formula</th><th>What it means</th><th>Common trap</th></tr>
+<tr><td>MOH</td><td>Indirect material costs / purchase volume × 100</td><td>Material overhead rate</td><td>Do not include marketing or unrelated costs</td></tr>
+<tr><td>Material</td><td>Weight kg × €/kg</td><td>Raw material cost</td><td>Convert grams to kg</td></tr>
+<tr><td>Material with loss</td><td>Base material / (1 − loss rate)</td><td>Cost of material needed for one good part</td><td>Do not use final weight if raw loss is given separately</td></tr>
+<tr><td>Paint</td><td>Gross paint kg × €/kg</td><td>Actual paint consumption cost</td><td>Use gross, not net remaining on part</td></tr>
+<tr><td>Depreciation</td><td>Investment / lifetime</td><td>Annual investment cost</td><td>Lifetime must be in years</td></tr>
+<tr><td>Effective hours</td><td>Days × shifts × h/shift × availability × utilisation</td><td>Productive machine hours</td><td>Availability and utilisation are different</td></tr>
+<tr><td>MHR</td><td>Annual machine cost / effective hours</td><td>Machine cost per hour</td><td>Low utilisation increases MHR</td></tr>
+<tr><td>Labour/part</td><td>Hourly labour cost × cycle sec / 3600</td><td>Labour cost per part</td><td>Shared operator means 0.5 operator</td></tr>
+<tr><td>Machine/part</td><td>MHR × cycle sec / 3600</td><td>Machine cost per part</td><td>Seconds must be converted to hours</td></tr>
+<tr><td>Scrap</td><td>Base cost / (1 − scrap rate)</td><td>Cost per good part</td><td>Better than multiplying by 1+scrap</td></tr>
+<tr><td>Break-even</td><td>(F2 − F1)/(V1 − V2)</td><td>Quantity where two processes have same cost</td><td>Use correct fixed and variable cost order</td></tr>
+<tr><td>MTM</td><td>1 TMU = 0.036 seconds</td><td>Convert MTM units to time</td><td>Do not forget walking or supplementary values</td></tr>
+<tr><td>SLOC</td><td>FP × language factor</td><td>Software lines of code</td><td>Language factor changes result</td></tr>
+<tr><td>COCOMO simple</td><td>PM = 2.4 × KDSI^1.05</td><td>Software effort</td><td>Use correct complexity class</td></tr>
+<tr><td>COCOMO complex</td><td>PM = 3.6 × KDSI^1.20</td><td>Software effort</td><td>Complexity drastically changes cost</td></tr>
+</table>
+</section>
+</main></body></html>

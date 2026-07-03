@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Software Estimation</title><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="style.css"><script src="app.js"></script></head><body><header><h1>Software Estimation</h1><p>Cost Engineering exam preparation hub: open-book strategy, professor-style word problems, theory answers, numericals, MTM, MHR, MOH, software, break-even and mock papers.</p></header>
+<nav>
+<a href="index.html">Home</a><a href="formulas.html">Formulas</a><a href="theory.html">Theory</a><a href="tricks.html">Professor Tricks</a>
+<a href="moh.html">MOH</a><a href="mhr.html">MHR</a><a href="bottomup.html">Bottom-up</a><a href="mtm.html">MTM</a>
+<a href="injection.html">Injection</a><a href="software.html">Software</a><a href="breakeven.html">Break-even</a><a href="mockpapers.html">Mock Papers</a><a href="calculators.html">Calculators</a>
+</nav>
+<main>
+<div class="card"><h2>Software estimation essentials</h2><p>Software costing usually follows: requirements → function points → SLOC/KDSI → COCOMO person-months → cost.</p></div>
+<div class="card exam"><h3>Example</h3><p>A software project has 30 inputs, 15 outputs, 20 inquiries, 12 internal files and 5 external interfaces. Use weights 4,5,4,10,7. Language factor C++ = 55 LOC/FP. Project is complex. Programmer cost is €150,000/year.</p></div>
+<div class="card solution"><p>FP = 30×4 + 15×5 + 20×4 + 12×10 + 5×7 = 430 FP. SLOC = 430×55 = 23,650 LOC = 23.65 KDSI. Complex COCOMO = 3.6×23.65^1.20 ≈ 160 PM. Monthly cost = 150,000/12 = 12,500. Cost = 160×12,500 ≈ <b>€2.0M</b>.</p></div>
+</main></body></html>
